@@ -62,7 +62,7 @@
 			word-break: keep-all;
 
 			@media screen and ( max-width: layout.$bp_sm ) {
-				font-size: clamp( 1.125rem, 5vw, 1.5rem );
+				font-size: clamp( 1.5rem, 5vw, 1.5rem );
 			}
 		}
 

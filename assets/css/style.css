@@ -1856,7 +1856,7 @@ figcaption {
 @media screen and (max-width: 640px) {
   .loop-view-grid .featured-post h3,
   .content-loop-grid .featured-post h3 {
-    font-size: clamp(1.125rem, 5vw, 1.5rem);
+    font-size: clamp(1.5rem, 5vw, 1.5rem);
   }
 }
 .loop-view-grid .featured-post p,
