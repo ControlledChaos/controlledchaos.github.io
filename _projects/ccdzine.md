@@ -29,7 +29,7 @@ Liquid is used by Shopify for its online store service. I had once fumbled my wa
 
 ## Controlled Chaos Design
 
-I came up with the Controlled Chaos name in 1984 for my landscaping and garden design services. The name lingered in my background during subsequent occupations then I put it back into service when I learned web design.
+I came up with the Controlled Chaos name in 1994 for my landscaping and garden design services. The name lingered in my background during subsequent occupations then I put it back into service when I learned web design.
 
 In contemplating a design for my own website, circa 2013, I decided to use the yin-yang symbol as a non-logo, thinking it clearly represents the dichotomy of control and chaos. So I began an Asian-flavored look.
 
