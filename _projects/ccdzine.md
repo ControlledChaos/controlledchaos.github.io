@@ -35,4 +35,4 @@ In contemplating a design for my own website, circa 2013, I decided to use the y
 
 The green comes from bamboo and for the life of me I can't recall form where the desaturated violet came. But they work together.
 
-Fonts used are Crimson Pro for the serif display font and the sans-serif text is a mix of the Red Hat family.
+Fonts used are [Crimson Pro](https://fonts.google.com/specimen/Crimson+Pro?preview.script=Latn) for the serif display font and the sans-serif text is a mix of the [Red Hat](https://fonts.google.com/?query=red+hat) family.
