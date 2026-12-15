@@ -23,7 +23,8 @@
 
 		</div>
 	</div>
-	<p class="final-message">{{ site.final_message | default: "No copyright claims." }}</p>
+	<p class="final-message"><span class="inline-svg">test</span> {{ site.final_message | default: "No copyright claims." }}</p>
+	{%- include svg/peace.svg -%}
 </footer>
 
 {%- include footer-common.html -%}
