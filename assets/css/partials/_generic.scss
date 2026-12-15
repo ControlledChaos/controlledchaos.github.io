@@ -377,6 +377,14 @@ figcaption {
 		vertical-align: middle;
 		height: 1em;
 	}
+
+	&.peace-svg-footer {
+		svg {
+			height: 1.25em;
+			position: relative;
+			top: -0.1em;
+		}
+	}
 }
 
 .fancybox-content {

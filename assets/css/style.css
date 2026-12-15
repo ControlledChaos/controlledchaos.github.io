@@ -929,6 +929,11 @@ figcaption {
   vertical-align: middle;
   height: 1em;
 }
+.inline-svg.peace-svg-footer svg {
+  height: 1.25em;
+  position: relative;
+  top: -0.1em;
+}
 
 .fancybox-content {
   padding: var(--ccd-spacing--y) var(--ccd-spacing--x);
