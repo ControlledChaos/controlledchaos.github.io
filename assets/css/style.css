@@ -2578,22 +2578,22 @@ figcaption {
   margin: var(--ccd-widget--ol--margin, var(--ccd-widget--list--margin, 1rem 0 0 0));
   padding: var(--ccd-widget--ol--padding, var(--ccd-widget--list--padding, 0 0 0 1em));
 }
-
-.page-sidebar .widget.widget-featured-projects .widget-featured-list li {
+.widget .widget-list-item {
   margin-top: 0.625rem;
 }
-.page-sidebar .widget.widget-featured-projects .widget-featured-link {
+
+.page-sidebar .widget#widget-featured-projects .featured-projects-widget-link {
   font-size: 1.125rem;
   font-weight: 650;
   text-decoration: none;
   line-height: 1.2;
 }
 @media screen and (max-width: 640px) {
-  .page-sidebar .widget.widget-featured-projects .widget-featured-link {
+  .page-sidebar .widget#widget-featured-projects .featured-projects-widget-link {
     font-size: 1.25rem;
   }
 }
-.page-sidebar .widget.widget-featured-projects .widget-featured-subtitle {
+.page-sidebar .widget#widget-featured-projects .featured-projects-widget-subtitle {
   display: block;
   margin-top: calc(var(--ccd-spacing--y--quarter) / 2);
   font-family: var(--ccd-fonts--secondary-stack);
@@ -2601,7 +2601,7 @@ figcaption {
   line-height: 1.35;
 }
 @media screen and (max-width: 640px) {
-  .page-sidebar .widget.widget-featured-projects .widget-featured-subtitle {
+  .page-sidebar .widget#widget-featured-projects .featured-projects-widget-subtitle {
     font-size: 1.125rem;
   }
 }
@@ -2626,60 +2626,57 @@ figcaption {
   display: none;
 }
 
-.widget.widget-latest-posts .widget-latest-list li {
-  margin-top: 0.625rem;
-}
-.widget.widget-latest-posts .widget-latest-link {
+.widget#widget-latest-posts .widget-latest-link {
   font-size: 1.125rem;
   font-weight: 650;
   text-decoration: none;
   line-height: 1.2;
 }
 @media screen and (max-width: 640px) {
-  .widget.widget-latest-posts .widget-latest-link {
+  .widget#widget-latest-posts .widget-latest-link {
     font-size: 1.25rem;
   }
 }
-.widget.widget-latest-posts .widget-latest-date,
-.widget.widget-latest-posts .widget-latest-cats {
+.widget#widget-latest-posts .widget-latest-posts-date,
+.widget#widget-latest-posts .widget-latest-posts-cats {
   display: block;
   font-family: var(--ccd-fonts--secondary-stack);
   font-size: 0.8125rem;
 }
 @media screen and (max-width: 640px) {
-  .widget.widget-latest-posts .widget-latest-date,
-  .widget.widget-latest-posts .widget-latest-cats {
+  .widget#widget-latest-posts .widget-latest-posts-date,
+  .widget#widget-latest-posts .widget-latest-posts-cats {
     font-size: 1rem;
   }
 }
 
-.widget.widget-owner .owner-widget-wrap {
+.widget#widget-owner .owner-widget-wrap {
   display: flex;
   gap: var(--ccd-spacing--x--half);
   margin-top: var(--ccd-spacing--y--half);
 }
 @media screen and (max-width: 800px) {
-  .widget.widget-owner .owner-widget-wrap {
+  .widget#widget-owner .owner-widget-wrap {
     flex-direction: column;
   }
 }
-.widget.widget-owner .owner-info p:first-of-type {
+.widget#widget-owner .owner-info p:first-of-type {
   margin: 0;
 }
-.widget.widget-owner .owner-links {
+.widget#widget-owner .owner-links {
   list-style: none;
   margin: 0;
 }
-.widget.widget-owner .owner-avatar {
+.widget#widget-owner .owner-avatar {
   width: var(--ccd-owner-avatar--size);
   min-width: var(--ccd-owner-avatar--size);
 }
-.widget.widget-owner .owner-avatar a {
+.widget#widget-owner .owner-avatar a {
   display: block;
   width: var(--ccd-owner-avatar--size);
   height: var(--ccd-owner-avatar--size);
 }
-.widget.widget-owner .owner-avatar img {
+.widget#widget-owner .owner-avatar img {
   display: block;
   aspect-ratio: 1/1;
   -o-object-fit: cover;
@@ -2687,15 +2684,15 @@ figcaption {
   -o-object-position: center center;
      object-position: center center;
 }
-.widget.widget-owner .owner-avatar figcaption {
+.widget#widget-owner .owner-avatar figcaption {
   display: block;
   padding: 0.5rem;
 }
 
-.widget.widget-page-links .page-links-widget-nav ul {
+.widget#widget-page-links .page-links-widget-nav ul {
   list-style: none;
 }
-.widget.widget-page-links.widget-footer .page-links-widget-nav ul {
+.widget#widget-page-links.widget-footer .page-links-widget-nav ul {
   -moz-column-count: 2;
        column-count: 2;
   -moz-column-width: 160px;

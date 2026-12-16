@@ -10,7 +10,7 @@
 
 	{%- assign slug = widget.path | remove: "_widgets/" | remove: widget.ext -%}
 
-	<div class="widget widget-aside widget-{{ slug }}">
+	<div id="widget-{{ slug }}" class="widget widget-aside">
 		{%- include widgets/{{ slug }}.html widget = widget -%}
 	</div>
 

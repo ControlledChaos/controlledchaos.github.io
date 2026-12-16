@@ -22,10 +22,13 @@
 		{%- endif -%}
 
 		{%- if links.size > 0 -%}
-		<ul class="owner-links">
+		<nav id="owner-widget-nav" class="widget-nav" role="directory" itemscope itemtype="http://schema.org/SiteNavigationElement"></nav>
+		<ul class="widget-list owner-links">
 
 			{%- for link in links -%}
-			<li><a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.name }}</a></li>
+			<li class="widget-list-item">
+				<a href="{{ link.url }}" class="widget-list-link" target="_blank" rel="noopener noreferrer">{{ link.name }}</a>
+			</li>
 			{%- endfor -%}
 
 		</ul>

@@ -119,17 +119,16 @@
 		margin: var( --ccd-widget--ol--margin, var( --ccd-widget--list--margin, 1rem 0 0 0 ) );
 		padding: var( --ccd-widget--ol--padding, var( --ccd-widget--list--padding, 0 0 0 1em ) );
 	}
+
+	.widget-list-item {
+		margin-top: 0.625rem;
+	}
 }
 
 // Featured projects.
-.page-sidebar .widget.widget-featured-projects {
+.page-sidebar .widget#widget-featured-projects {
 
-	.widget-featured-list {
-		li {
-			margin-top: 0.625rem;
-		}
-	}
-	.widget-featured-link {
+	.featured-projects-widget-link {
 		font-size: 1.125rem;
 		font-weight: 650;
 		text-decoration: none;
@@ -139,7 +138,7 @@
 			font-size: 1.25rem;
 		}
 	}
-	.widget-featured-subtitle {
+	.featured-projects-widget-subtitle {
 		display: block;
 		margin-top: calc( var( --ccd-spacing--y--quarter ) / 2 );
 		font-family: var( --ccd-fonts--secondary-stack );
@@ -171,13 +170,8 @@
 }
 
 // Latest posts.
-.widget.widget-latest-posts {
+.widget#widget-latest-posts {
 
-	.widget-latest-list {
-		li {
-			margin-top: 0.625rem;
-		}
-	}
 	.widget-latest-link {
 		font-size: 1.125rem;
 		font-weight: 650;
@@ -189,8 +183,8 @@
 
 		}
 	}
-	.widget-latest-date,
-	.widget-latest-cats {
+	.widget-latest-posts-date,
+	.widget-latest-posts-cats {
 		display: block;
 		font-family: var( --ccd-fonts--secondary-stack );
 		font-size: 0.8125rem;
@@ -203,7 +197,7 @@
 }
 
 // Owner info.
-.widget.widget-owner {
+.widget#widget-owner {
 
 	.owner-widget-wrap {
 		display: flex;
@@ -246,7 +240,7 @@
 }
 
 // Page links.
-.widget.widget-page-links {
+.widget#widget-page-links {
 	.page-links-widget-nav {
 		ul {
 			list-style: none;

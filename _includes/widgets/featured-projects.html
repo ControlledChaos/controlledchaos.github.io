@@ -12,21 +12,23 @@
 
 {%- if projects.size > 0 -%}
 
-<ul class="widget-featured-list">
-{%- for project in projects | limit: limit -%}
+<nav id="featured-projects-widget-nav" class="widget-nav" role="directory" itemscope itemtype="http://schema.org/SiteNavigationElement"></nav>
+	<ul id="featured-projects-widget-list" class="widget-list">
+	{%- for project in projects | limit: limit -%}
 
-	{%- unless project.featured and project.featured != blank -%}
-		{%- continue -%}
-	{%- endunless -%}
+		{%- unless project.featured and project.featured != blank -%}
+			{%- continue -%}
+		{%- endunless -%}
 
-	<li class="widget-featured-item">
-		<a href="{{ project.url }}" class="widget-featured-link">{{ project.title }}</a>
-		{%- if project.subtitle %}
-		<span class="widget-featured-subtitle">{{ project.subtitle }}</span>
-		{% endif -%}
-	</li>
-{%- endfor -%}
-</ul>
+		<li class="widget-list-item">
+			<a href="{{ project.url }}" class="widget-list-link featured-projects-widget-link">{{ project.title }}</a>
+			{%- if project.subtitle %}
+			<span class="featured-projects-widget-subtitle">{{ project.subtitle }}</span>
+			{% endif -%}
+		</li>
+	{%- endfor -%}
+	</ul>
+</nav>
 
 {%- else -%}
 <p>No projects found</p>
