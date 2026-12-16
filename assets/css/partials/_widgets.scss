@@ -119,7 +119,10 @@
 		margin: var( --ccd-widget--ol--margin, var( --ccd-widget--list--margin, 1rem 0 0 0 ) );
 		padding: var( --ccd-widget--ol--padding, var( --ccd-widget--list--padding, 0 0 0 1em ) );
 	}
+}
 
+// Sidebar widgets.
+.page-sidebar {
 	.widget-list-item {
 		margin-top: 0.625rem;
 	}
