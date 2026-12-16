@@ -132,7 +132,7 @@
 .widgets-footer {
 	.widget-list-item {
 		@media screen and ( max-width: l.$bp_sm ) {
-			margin-top: var( --ccd-spacing--y--quarter );
+			margin-top: calc( var( --ccd-spacing--y ) / 8 );
 		}
 	}
 }
