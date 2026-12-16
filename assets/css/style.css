@@ -2607,15 +2607,15 @@ figcaption {
   }
 }
 
-.widgets-footer .widget.widget-featured-projects {
+.widgets-footer .widget#widget-featured-projects {
   order: 3;
 }
 @media screen and (max-width: 960px) {
-  .widgets-footer .widget.widget-featured-projects {
+  .widgets-footer .widget#widget-featured-projects {
     order: unset;
   }
 }
-.widgets-footer .widget.widget-featured-projects ul {
+.widgets-footer .widget#widget-featured-projects ul {
   list-style: none;
   -moz-column-count: 1;
        column-count: 1;
@@ -2623,7 +2623,7 @@ figcaption {
        column-width: 160px;
   column-wrap: wrap;
 }
-.widgets-footer .widget.widget-featured-projects .featured-projects-widget-subtitle {
+.widgets-footer .widget#widget-featured-projects .featured-projects-widget-subtitle {
   display: none;
 }
 
