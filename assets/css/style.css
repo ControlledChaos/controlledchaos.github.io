@@ -2584,7 +2584,7 @@ figcaption {
 }
 
 @media screen and (max-width: 640px) {
-  .footer-widgets .widget-list-item {
+  .widgets-footer .widget-list-item {
     margin-top: var(--ccd-spacing--y--quarter);
   }
 }
