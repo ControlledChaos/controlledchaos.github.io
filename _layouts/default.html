@@ -1,6 +1,14 @@
 ---
 layout: common
 ---
+
+{%- if page.post_image -%}
+	{%- assign image_dir = page.date | date: "posts/images/%Y/%m/" | append: page.slug | append: "/" -%}
+	{%- assign image_src = image_dir | append: page.post_image -%}
+{%- else -%}
+	{%- assign image_src = "assets/img/site-image.jpg" -%}
+{%- endif -%}
+
 <article class="main-article page-article">
 
 	<section class="post-cover">
