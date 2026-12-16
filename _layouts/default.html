@@ -3,16 +3,24 @@ layout: common
 ---
 <article class="main-article page-article">
 
-	{%- if page.title and page.url != "/" -%}
-	<header class="page-header">
-		<h1 id="{{ page.title | slugify }}" class="page-title">{{ page.title }}</h1>
+	<section class="post-cover">
+		<figure class="post-image">
+			<img src="{{ image_src | absolute_url }}" role="presentation" />
+		</figure>
+		<div>
+			<header class="post-header">
 
-		{%- if page.subtitle -%}
-		<p class="page-subtitle">{{ page.subtitle }}</p>
-		{%- endif -%}
+				{%- if page.title -%}
+				<h2 class="page-title post-title">{{ page.title }}</h2>
+				{%- endif -%}
 
-	</header>
-	{%- endif -%}
+				{%- if page.subtitle -%}
+				<p class="page-subtitle post-subtitle">{{ page.subtitle }}</p>
+				{%- endif -%}
+
+			</header>
+		</div>
+	</section>
 
 	<div class="page-content">
 		{{ content }}
