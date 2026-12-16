@@ -2622,18 +2622,18 @@ figcaption {
        column-width: 160px;
   column-wrap: wrap;
 }
-.widgets-footer .widget.widget-featured-projects .widget-featured-subtitle {
+.widgets-footer .widget.widget-featured-projects .featured-projects-widget-subtitle {
   display: none;
 }
 
-.widget#widget-latest-posts .widget-latest-link {
+.widget#widget-latest-posts .widget-latest-posts-link {
   font-size: 1.125rem;
   font-weight: 650;
   text-decoration: none;
   line-height: 1.2;
 }
 @media screen and (max-width: 640px) {
-  .widget#widget-latest-posts .widget-latest-link {
+  .widget#widget-latest-posts .widget-latest-posts-link {
     font-size: 1.25rem;
   }
 }
