@@ -23,15 +23,12 @@
 			"thumb summary summary";
 		margin-top: var( --ccd-spacing--x, 2rem );
 		padding-top: var( --ccd-spacing--x, 2rem );
+		border-top: var( --ccd-box--border, none );
 
 		@media screen and ( max-width: layout.$bp_sm ) {
 			display: flex;
 			flex-direction: column;
 			gap: calc( var( --ccd-spacing--x ) / 1 ) 0;
-		}
-
-		&:not( :first-of-type ) {
-			border-top: var( --ccd-box--border, none );
 		}
 	}
 
