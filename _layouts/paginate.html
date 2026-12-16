@@ -12,16 +12,32 @@ layout: common
 	{%- endif -%}
 {%- endcapture -%}
 
+{%- if page.post_image -%}
+	{%- assign image_src = "assets/img/"" | append: page.post_image -%}
+{%- else -%}
+	{%- assign image_src = "assets/img/site-image.jpg" -%}
+{%- endif -%}
+
 {%- if page.title and page.url != "/" -%}
 
-<header class="page-header">
-	<h1 id="{{ page.title | slugify }}" class="page-title">{{ page.title }}</h1>
+<section class="page-cover">
+	<figure class="page-image">
+		<img src="{{ image_src | absolute_url }}" role="presentation" />
+	</figure>
+	<div>
+		<header class="page-header">
 
-	{%- if page.subtitle -%}
-	<p class="page-subtitle">{{ page.subtitle }}</p>
-	{%- endif -%}
+			{%- if page.title -%}
+			<h2 class="page-title page-title">{{ page.title }}</h2>
+			{%- endif -%}
 
-</header>
+			{%- if page.subtitle -%}
+			<p class="page-subtitle page-subtitle">{{ page.subtitle }}</p>
+			{%- endif -%}
+
+		</header>
+	</div>
+</section>
 
 {%- endif -%}
 
