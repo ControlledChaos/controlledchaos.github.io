@@ -1741,6 +1741,10 @@ figcaption {
   border-top: var(--ccd-box--border);
 }
 
+.posts-cover {
+  margin-top: var(--ccd-spacing--y);
+}
+
 .posts-loop.loop-view-list .entry-article {
   width: 100%;
   max-width: 100%;

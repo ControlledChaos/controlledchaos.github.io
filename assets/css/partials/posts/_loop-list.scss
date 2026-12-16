@@ -5,6 +5,10 @@
 @use '../../modules/layout';
 @use '../../modules/colors';
 
+.posts-cover {
+	margin-top: var( --ccd-spacing--y );
+}
+
 .posts-loop.loop-view-list {
 
 	.entry-article {
