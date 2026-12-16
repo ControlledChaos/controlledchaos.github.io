@@ -4,6 +4,7 @@ permalink: /downloads/
 title: "Featured Products"
 subtitle: "Download anything you like, always for free."
 description: "Have a look for something you like, or ask me to build it for you."
+post_image: "folders.jpg"
 tabs:
   - tab: "WordPress"
     section: "wordpress"

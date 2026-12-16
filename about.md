@@ -4,7 +4,7 @@ page_type: "ProfilePage"
 title: "Meet Greg Sweet"
 subtitle: "Donkey wrangler turned web geek."
 description: "Learn a bit about me before choosing someone to build your project."
-published: "July, 15, 2026"
+post_image: "hello.jpg"
 ---
 I am not a young man. I grew up before the internet existed, at least as we know it. When personal computers came along they did not interest me. In high school I began an elective course that assigned an Apple IIe, and a floppy disc that was actually floppy, but I quickly changed to wood shop.
 

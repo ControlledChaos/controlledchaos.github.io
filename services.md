@@ -5,7 +5,7 @@ page_type: "AboutPage"
 title: "Web Services"
 subtitle: "Design, code, maintenance, and content creation."
 description: "Full-scale website design, user interface, graphics, color palettes, and more."
-published: "July, 15, 2026"
+post_image: "web.jpg"
 front: "services"
 tabs:
   - tab: "Design"
