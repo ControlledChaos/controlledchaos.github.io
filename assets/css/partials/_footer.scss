@@ -2,6 +2,8 @@
 /// Site footer styles
 ///
 
+@use '../modules/layout' as l;
+
 .site-footer {
 	position: relative;
 	margin: var( --ccd-site-footer--margin, 0 );
@@ -19,6 +21,22 @@
 		object-position: center center;
 		opacity: 20%;
 		filter: grayscale( 30% );
+	}
+
+	.widgets-footer {
+		width: 100%;
+		margin: 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: var( --ccd-spacing--y--half, 1rem ) var( --ccd-spacing--x--half, 1rem );
+
+		@media screen and ( max-width: l.$bp_med ) {
+			display: grid;
+			grid-template-columns: repeat( 2, 1fr );
+		}
+		@media screen and ( max-width: l.$bp_med ) {
+			grid-template-columns: repeat( 1, 1fr );
+		}
 	}
 
 	.site-info {

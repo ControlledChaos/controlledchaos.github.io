@@ -4,22 +4,6 @@
 
 @use '../modules/layout' as l;
 
-.widgets-footer {
-	width: 100%;
-	margin: 0;
-	display: flex;
-	flex-wrap: wrap;
-	gap: var( --ccd-spacing--y--half, 1rem ) var( --ccd-spacing--x--half, 1rem );
-
-	@media screen and ( max-width: l.$bp_med ) {
-		display: grid;
-		grid-template-columns: repeat( 2, 1fr );
-	}
-	@media screen and ( max-width: l.$bp_med ) {
-		grid-template-columns: repeat( 1, 1fr );
-	}
-}
-
 .widget {
 	&.widget-footer {
 		min-width: 320px;
