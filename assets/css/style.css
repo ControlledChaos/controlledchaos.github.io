@@ -1267,6 +1267,10 @@ figcaption {
   width: 100%;
 }
 
+.page-article {
+  margin-top: var(--ccd-spacing--y);
+}
+
 .page-title {
   margin-top: var(--ccd-spacing--y);
   font-size: var(--ccd-page-title--font-size, var(--ccd-heading-primary--font-size, 2rem));
