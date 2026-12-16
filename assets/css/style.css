@@ -2583,6 +2583,12 @@ figcaption {
   margin-top: 0.625rem;
 }
 
+@media screen and (max-width: 640px) {
+  .footer-widgets .widget-list-item {
+    margin-top: var(--ccd-spacing--y--quarter);
+  }
+}
+
 .page-sidebar .widget#widget-featured-projects .featured-projects-widget-link {
   font-size: 1.125rem;
   font-weight: 650;
