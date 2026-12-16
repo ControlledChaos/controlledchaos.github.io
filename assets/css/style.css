@@ -1337,6 +1337,17 @@ figcaption {
 .page-cover > div * {
   color: #ffffff !important;
 }
+.page-cover .page-header {
+  text-align: center;
+}
+.page-cover .page-title {
+  margin: 0.5em 0 0 0;
+  line-height: 80%;
+}
+.page-cover .page-subtitle {
+  margin-top: 1rem;
+  line-height: 1.35;
+}
 
 .page-content,
 .loop-content {
