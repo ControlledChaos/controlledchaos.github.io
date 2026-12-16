@@ -2627,14 +2627,14 @@ figcaption {
   display: none;
 }
 
-.widget#widget-latest-posts .widget-latest-posts-link {
+.widget#widget-latest-posts .widget-list-link {
   font-size: 1.125rem;
   font-weight: 650;
   text-decoration: none;
   line-height: 1.2;
 }
 @media screen and (max-width: 640px) {
-  .widget#widget-latest-posts .widget-latest-posts-link {
+  .widget#widget-latest-posts .widget-list-link {
     font-size: 1.25rem;
   }
 }
